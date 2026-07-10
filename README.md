@@ -1,6 +1,6 @@
 # Privacy Policy — FreelanceReceipt
 
-**Last updated: 2026-06-28**
+**Last updated: 2026-07-10**
 **Developer: Alexandre Samson · adp.samson@gmail.com**
 
 ---
@@ -105,13 +105,31 @@ FreelanceReceipt is intended for users aged **16 and older** (or the applicable 
 
 ---
 
-## 9. Contact
+## 9. Account Deletion
+
+You can request deletion of your account and all associated data at any time.
+
+**How to request deletion:**
+Send an email to **adp.samson@gmail.com** with the subject line **"Delete My Account"** from the email address associated with your FreelanceReceipt account.
+
+**What gets deleted:**
+- Your Firebase Authentication account (email address, login credentials) is permanently deleted.
+- Your Google Play purchase token association is removed from our records.
+- We will confirm deletion by email within **14 days**.
+
+**What is not affected by this request:**
+- Receipt data stored locally on your device is never transmitted to us and is not covered by this process — you can delete it at any time within the App, or automatically by uninstalling the App.
+- Purchase records may be retained by Google Play for accounting and legal purposes independent of your FreelanceReceipt account; see Google Play's own policies for details.
+
+---
+
+## 10. Contact
 
 Alexandre Samson
 **Email:** adp.samson@gmail.com
 
 ---
 
-## 10. Changes to This Policy
+## 11. Changes to This Policy
 
 We may update this Privacy Policy from time to time. Changes will be posted in the App's settings screen and/or in the Play Store listing. The "Last updated" date at the top reflects the most recent revision. Continued use of the App after changes constitutes acceptance of the updated policy.
